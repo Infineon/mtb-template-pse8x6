@@ -1,35 +1,31 @@
-# ModusToolbox PSE8XXGP BSP Template Library Release Notes
+# ModusToolbox PSE8X6 BSP Template Library Release Notes
 
 ### What Changed?
-#### v1.3.0
-- Updated BSP template dependencies
-- Added CYBSP_MCUBOOT_HEADER_SIZE define to bsp.mk
-#### v1.2.0
-- Enhanced API naming for CM55/U55/CM33 special operations while maintaining backward compatibility
-  - Added CM55 debug mode configuration option during enablement
-- Updated documentation
 #### v1.1.0
-Minor bug-fixes
+- Added LLVM 22.1.0 compiler support
+- Added PSE8X6-specific reserved-resource files for EPC2 and EPC4 devices
+- Updated documentation for the PSE8X6 template
 #### v1.0.0
 Initial release
 
 ### Supported Software and Tools
-This version of mtb-template-pse8xxgp was validated for compatibility with the following Software and Tools:
+This version of mtb-template-pse8x6 was validated for compatibility with the following Software and Tools:
 
 | Software and Tools                        | Version |
-| :---                                      | :----:  |
-| ModusToolbox™ Software Environment        | 3.5.0   |
-| GCC Compiler                              | 11.3    |
-| IAR Compiler                              | 9.50    |
+| :---------------------------------------- | :-----: |
+| ModusToolbox™ Software Environment        | 3.8.0   |
+| GCC Compiler                              | 14.2.1  |
+| IAR Compiler                              | 9.70.4  |
 | ARM Compiler                              | 6.22    |
+| Arm Toolchain for Embedded (ATfE)         | 22.1.0  |
 
-Minimum required ModusToolbox™ Software Environment: v3.5.0
+Minimum required ModusToolbox™ Software Environment: v3.8.0
 
 ### More information
-* [Development Board Documentation](https://www.cypress.com/documentation/development-kitsboards)
-* [Cypress Semiconductor, an Infineon Technologies Company](https://www.cypress.com)
+* [Development Board Documentation](https://www.infineon.com/cms/en/design-support/finder-selection-tools/product-finder/evaluation-board/)
+* [Infineon Technologies AG](https://www.infineon.com)
 * [Infineon GitHub](https://github.com/infineon)
-* [ModusToolbox™](https://www.cypress.com/products/modustoolbox-software-environment)
+* [ModusToolbox™](https://www.infineon.com/modustoolbox)
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2022-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2022-2026.
