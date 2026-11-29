@@ -1,6 +1,8 @@
 # ModusToolbox PSE8X6 BSP Template Library Release Notes
 
 ### What Changed?
+#### v1.2.0
+- Added C++ linkage guards to startup and system code for LLVM compatibility
 #### v1.1.0
 - Added LLVM 22.1.0 compiler support
 - Added PSE8X6-specific reserved-resource files for EPC2 and EPC4 devices
@@ -13,13 +15,13 @@ This version of mtb-template-pse8x6 was validated for compatibility with the fol
 
 | Software and Tools                        | Version |
 | :---------------------------------------- | :-----: |
-| ModusToolbox™ Software Environment        | 3.8.0   |
+| ModusToolbox™ Software Environment        | 3.9.0   |
 | GCC Compiler                              | 14.2.1  |
 | IAR Compiler                              | 9.70.4  |
 | ARM Compiler                              | 6.22    |
 | Arm Toolchain for Embedded (ATfE)         | 22.1.0  |
 
-Minimum required ModusToolbox™ Software Environment: v3.8.0
+Minimum required ModusToolbox™ Software Environment: v3.9.0
 
 ### More information
 * [Development Board Documentation](https://www.infineon.com/cms/en/design-support/finder-selection-tools/product-finder/evaluation-board/)
